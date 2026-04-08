@@ -1,10 +1,11 @@
 # 🤖 ATS Resume Analyzer & AI Resume Generator — Telegram Bot
 
-A Python Telegram bot that:
-1. **Analyzes** your resume against a job description (ATS score, missing keywords, suggestions)
-2. **Generates** a fully ATS-optimized resume from your CV using **Google Gemini 2.0 Flash AI**
+An AI-powered Telegram bot that analyzes resumes against job descriptions and generates ATS-optimized, job-ready resumes using Google Gemini AI.
 
 ---
+
+## 💡 Problem Statement
+Most resumes fail Applicant Tracking Systems (ATS) due to poor keyword optimization and formatting. This bot automates resume analysis and enhancement, helping candidates improve their chances of getting shortlisted.
 
 ## ✨ Features
 
@@ -12,6 +13,24 @@ A Python Telegram bot that:
 |---|---|
 | ATS Score + Missing Keywords + Improved Resume | `/start` |
 | AI-Powered ATS Resume Generator (.docx + .pdf) | `/generate_resume` |
+
+---
+
+## 🚀 Key Highlights
+1. Automated ATS score calculation based on job description matching
+2. Intelligent keyword extraction and gap analysis
+3. AI-powered resume rewriting using Google Gemini
+4. Generates both PDF and DOCX optimized resumes
+5. End-to-end workflow via Telegram chat interface
+
+---
+
+## ✨ Features
+
+📊 ATS Score calculation with missing keyword detection
+🤖 AI-powered resume optimization using Gemini
+📄 Resume generation in PDF and DOCX formats
+💬 Interactive Telegram bot workflow
 
 ---
 
